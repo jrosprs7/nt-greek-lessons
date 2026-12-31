@@ -25,12 +25,14 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 | **Pre-Study** | Prep for Ch. 1 | Whole alphabet, Standard Modern Greek sounds, vowel/consonant clusters, stress & silent breathings, 50 common NT words | Ready |
 | **Lesson 1** | Ch. 1 (*The alphabet*) | Live alphabet verification, false friends, sound clusters, *Polis* greetings & classroom cues, **John 1:1–5 (SBLGNT)** read-aloud | Ready |
 | **Lesson 2** | Ch. 2 (*Basic sentences*) | Regular present active indicative verbs (`-ω` verbs), first lesson vocabulary table, **John 10:14–15 (SBLGNT)** read-aloud | Ready |
-| **Lesson 3** | Ch. 2–3 bridge (`-έω` verbs) | Present active indicative of `-έω` contract verbs (`ποιέω`, `φιλέω`, `λαλέω`) | Planned |
+| **Lesson 3** | Ch. 2–3 bridge (`-έω` verbs) | Present active indicative of `-έω` contract verbs (`φιλέω`, `ποιέω`, `λαλέω`), 14-word vocabulary table, **John 14:10 (SBLGNT)** read-aloud | Ready |
 | **Lessons 4+** | Ch. 3–20 | Cases & gender, prepositions, adjectives, tenses, moods, pronouns, participles, voices, perfect, subjunctive, and beyond | Planned |
 
 ## Folder Structure
 
 - `index.html` — GitHub Pages student portal linking all published course PDFs and the Classroom Greek Audio Handout.
+- `Vocabulary/Comprehensive_Vocabulary_Print.pdf` — Grayscale A4 complete course vocabulary handbook (16 pages, 381 core NT words across Lessons 1–21 + alphabetical Α–Ω index, embedded Gentium Plus).
+- `Vocabulary/Comprehensive_Vocabulary_Phone.pdf` — Colored narrow mobile vocabulary handbook (36 pages, 1 lesson per page + Α–Ω index, embedded Gentium Plus).
 - `Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf` — Grayscale A4 pre-study guide (PDF, embedded Gentium Plus) with Modern Greek letter-name cues (**AL**-fa, **VEE**-ta, etc.).
 - `Lesson_01/Lesson_01_Slides.pdf` — Colored **16:9 widescreen** slide deck (PDF, embedded Gentium Plus) for live Zoom screen-sharing.
 - `Lesson_01/Lesson_01_Student_Notes_Print.pdf` — Grayscale A4 portrait student notes (PDF, embedded Gentium Plus) for printing/photocopying.
@@ -38,6 +40,9 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 - `Lesson_02/Lesson_02_Slides.pdf` — Colored 16:9 widescreen Lesson 2 slides (14 slides, PDF).
 - `Lesson_02/Lesson_02_Student_Notes_Print.pdf` — Grayscale A4 Lesson 2 student notes with the first Lesson Vocabulary Table (PDF).
 - `Lesson_02/Lesson_02_Student_Notes_Phone.pdf` — Colored narrow single-column Lesson 2 mobile notes with stacked Vocabulary cards (PDF).
+- `Lesson_03/Lesson_03_Slides.pdf` — Colored 16:9 widescreen Lesson 3 slides (14 slides, PDF).
+- `Lesson_03/Lesson_03_Student_Notes_Print.pdf` — Grayscale A4 Lesson 3 student notes with 14-word Vocabulary Table (PDF).
+- `Lesson_03/Lesson_03_Student_Notes_Phone.pdf` — Colored narrow single-column Lesson 3 mobile notes with stacked Vocabulary and reading cards (PDF).
 
 *(Facilitator plans, homework answer keys, and internal briefs are kept local-only via `.gitignore`. The interactive Classroom Greek Handout and its audio recordings are hosted separately at [koine-classroom-greek](https://github.com/jrosprs7/koine-classroom-greek).)*
 
