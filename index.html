@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Beginner New Testament Greek — Course Materials</title>
+  <meta name="description" content="Student notes, printable handouts, and live slides for Beginner New Testament Greek (Koine polytonic spelling with Standard Modern Greek pronunciation)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --surface-subtle: #f8fafc;
+      --ink: #16202a;
+      --muted: #526171;
+      --accent: #1b5e8a;
+      --accent-dark: #134668;
+      --accent-soft: #e8f2f9;
+      --ready-bg: #e4f3ea;
+      --ready-ink: #115534;
+      --ready-border: #b9e0c8;
+      --planned-bg: #eef2f6;
+      --planned-ink: #4a5a6a;
+      --border: #dde5ed;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(18, 60, 89, 0.05);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .greek {
+      font-family: 'Gentium Plus', Georgia, serif;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #123c59 0%, #1b5e8a 100%);
+      color: #fff;
+      padding: 28px 16px 26px;
+    }
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .hero-kicker {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      margin: 0 0 4px;
+      font-size: clamp(1.5rem, 5vw, 2.15rem);
+      line-height: 1.18;
+      font-weight: 700;
+    }
+    .hero-greek {
+      font-family: 'Gentium Plus', Georgia, serif;
+      font-size: clamp(1.1rem, 3.6vw, 1.38rem);
+      opacity: 0.94;
+      margin: 0 0 12px;
+    }
+    .hero-note {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      opacity: 0.93;
+      margin: 0 0 18px;
+      max-width: 720px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: background 0.15s ease, transform 0.08s ease;
+    }
+    .hero-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    .hero-btn:active { transform: translateY(1px); }
+    .hero-btn.primary {
+      background: #fff;
+      color: #123c59;
+      border-color: #fff;
+    }
+    .hero-btn.primary:hover { background: #eef5fa; }
+
+    /* Main container */
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    /* Format guide strip */
+    .format-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .format-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      box-shadow: var(--shadow);
+    }
+    .format-icon {
+      flex: 0 0 auto;
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+    }
+    .format-item strong {
+      display: block;
+      font-size: 0.85rem;
+      margin-bottom: 2px;
+    }
+    .format-item span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.38;
+    }
+
+    /* Section heading */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 4px 0 -8px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .section-head p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Lesson Cards */
+    .lessons {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .stage-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .ref-tag {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .status-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--ready-bg);
+      color: var(--ready-ink);
+      border: 1px solid var(--ready-border);
+    }
+    .status-pill.planned {
+      background: var(--planned-bg);
+      color: var(--planned-ink);
+      border-color: var(--border);
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+    .card-desc {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .scripture-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin: 0 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 14px;
+    }
+    .scripture-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    .scripture-greek {
+      font-family: 'Gentium Plus', Georgia, serif;
+      font-size: 1.08rem;
+      color: var(--ink);
+    }
+
+    /* Resource links grid */
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .resource-item {
+      display: flex;
+      align-items: stretch;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+      background: var(--surface-subtle);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .resource-item:hover {
+      border-color: var(--accent);
+      box-shadow: 0 3px 10px rgba(27, 94, 138, 0.1);
+    }
+    .resource-open {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 12px 13px;
+      text-decoration: none;
+      color: var(--ink);
+      min-width: 0;
+    }
+    .resource-icon {
+      flex: 0 0 auto;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+    }
+    .resource-meta {
+      min-width: 0;
+    }
+    .resource-title {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+    .resource-sub {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .resource-dl {
+      flex: 0 0 42px;
+      display: grid;
+      place-items: center;
+      border-left: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+      background: #fff;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .resource-dl:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* Companion Audio Card */
+    .companion-card {
+      background: linear-gradient(135deg, #f0f7fc 0%, #ffffff 100%);
+      border: 1px solid #c4dced;
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow);
+    }
+    .companion-body {
+      flex: 1 1 320px;
+    }
+    .companion-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .companion-body h3 {
+      margin: 0 0 4px;
+      font-size: 1.08rem;
+    }
+    .companion-body p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .companion-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .companion-btn:hover { background: var(--accent-dark); }
+
+    /* Roadmap */
+    .roadmap-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .roadmap-card {
+      background: var(--surface);
+      border: 1px dashed #c8d4e0;
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .roadmap-card h3 {
+      margin: 8px 0 4px;
+      font-size: 1rem;
+    }
+    .roadmap-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Pronunciation Key */
+    details.pron-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    details.pron-card summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    details.pron-card summary::-webkit-details-marker { display: none; }
+    details.pron-card summary .chev {
+      transition: transform 0.2s ease;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+    details.pron-card[open] summary .chev {
+      transform: rotate(180deg);
+    }
+    .pron-body {
+      padding: 0 20px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .pron-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .pron-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .pron-box strong {
+      display: block;
+      color: var(--ink);
+      margin-bottom: 4px;
+      font-size: 0.84rem;
+    }
+    .pron-box p {
+      margin: 0;
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84em;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 16px 36px;
+      color: var(--muted);
+      font-size: 0.82rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 16px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 680px) {
+      .format-strip {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 16px;
+      }
+      .section-head {
+        flex-direction: column;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-kicker">Live Zoom Course · Polytonic Koine + Standard Modern Greek Pronunciation</div>
+      <h1>Beginner New Testament Greek</h1>
+      <p class="hero-greek">Ἑλληνικὴ τῆς Καινῆς Διαθήκης</p>
+      <p class="hero-note">
+        Ground-up course materials for absolute beginners learning to read, pronounce, and understand New Testament Greek.
+        Grammar follows Jeremy Duff (<em>The Elements of New Testament Greek</em>, 3rd ed.), paired with brief spoken-Greek
+        practice inspired by <em>Polis</em> and exact Scripture readings from the <strong>SBLGNT</strong>.
+      </p>
+      <div class="hero-actions">
+        <a class="hero-btn primary" href="Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          Open Pre-Study Manual
+        </a>
+        <a class="hero-btn" href="https://jrosprs7.github.io/koine-classroom-greek/" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          Classroom Greek Audio Handout ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Format guide -->
+    <section class="format-strip" aria-label="Material formats">
+      <div class="format-item">
+        <div class="format-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        </div>
+        <div>
+          <strong>Phone Notes</strong>
+          <span>Narrow single-column color PDF — comfortable reading on phones without zooming.</span>
+        </div>
+      </div>
+      <div class="format-item">
+        <div class="format-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        </div>
+        <div>
+          <strong>Print Notes (A4)</strong>
+          <span>Clean grayscale PDF designed for crisp home printing and photocopying.</span>
+        </div>
+      </div>
+      <div class="format-item">
+        <div class="format-icon" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div>
+          <strong>Live Slides (16:9)</strong>
+          <span>Widescreen color deck used during live Zoom lessons for review anytime.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Companion Audio Handout -->
+    <section class="companion-card" aria-label="Interactive Classroom Greek Audio Handout">
+      <div class="companion-body">
+        <div class="companion-kicker">Interactive Audio Companion</div>
+        <h3>Speaking Koine Greek in an Online Class</h3>
+        <p>
+          100 classroom expressions and 3 short dialogues with one-tap Standard Modern Greek audio recordings
+          and a printable PDF handout.
+        </p>
+      </div>
+      <a class="companion-btn" href="https://jrosprs7.github.io/koine-classroom-greek/" target="_blank" rel="noopener">
+        Open Audio Handout ↗
+      </a>
+    </section>
+
+    <!-- Ready Lessons -->
+    <div class="section-head">
+      <h2>Course Materials</h2>
+      <p>Tap any card to view in your browser, or use the right icon to download.</p>
+    </div>
+
+    <section class="lessons" aria-label="Available course lessons">
+      <!-- Pre-Study -->
+      <article class="card">
+        <div class="card-top">
+          <div class="badges">
+            <span class="stage-badge">Pre-Study</span>
+            <span class="ref-tag">Prep for Duff, Chapter 1</span>
+          </div>
+          <span class="status-pill">Ready</span>
+        </div>
+        <h3>The Greek Alphabet &amp; Basic Reading</h3>
+        <p class="card-desc">
+          Work through this manual before Lesson 1. Introduces all 24 letters with Modern Greek names
+          (<strong>AL</strong>-fa, <strong>VEE</strong>-ta, <strong>EE</strong>-ta…), the six false friends,
+          five vowel sounds, diphthongs, consonant pairs, stress &amp; silent marks, and 50 common New Testament words.
+        </p>
+        <div class="resource-grid">
+          <div class="resource-item">
+            <a class="resource-open" href="Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Pre-Study Manual (A4 Print PDF)</span>
+                <span class="resource-sub">5 pages · 311 KB · Grayscale</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf" download title="Download Pre-Study Manual PDF" aria-label="Download Pre-Study Manual PDF">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Lesson 1 -->
+      <article class="card">
+        <div class="card-top">
+          <div class="badges">
+            <span class="stage-badge">Lesson 1</span>
+            <span class="ref-tag">Duff, Chapter 1 · The Alphabet</span>
+          </div>
+          <span class="status-pill">Ready</span>
+        </div>
+        <h3>The Greek Alphabet &amp; Basic Reading</h3>
+        <p class="card-desc">
+          Live alphabet verification, false friends, vowel &amp; consonant clusters, <em>Polis</em>-style greetings and
+          classroom cues, original classroom reading practice, and our first Greek New Testament read-aloud.
+        </p>
+        <div class="scripture-box">
+          <span class="scripture-label">Scripture Read-Aloud · John 1:1–5 (SBLGNT)</span>
+          <span class="scripture-greek">Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν…</span>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_01/Lesson_01_Student_Notes_Phone.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Student Notes (Phone)</span>
+                <span class="resource-sub">9 pages · 185 KB · Color</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_01/Lesson_01_Student_Notes_Phone.pdf" download title="Download Lesson 1 Phone Notes" aria-label="Download Lesson 1 Phone Notes">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_01/Lesson_01_Student_Notes_Print.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Student Notes (A4 Print)</span>
+                <span class="resource-sub">3 pages · 186 KB · Grayscale</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_01/Lesson_01_Student_Notes_Print.pdf" download title="Download Lesson 1 Print Notes" aria-label="Download Lesson 1 Print Notes">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_01/Lesson_01_Slides.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Live Lesson Slides</span>
+                <span class="resource-sub">15 slides · 175 KB · 16:9</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_01/Lesson_01_Slides.pdf" download title="Download Lesson 1 Slides" aria-label="Download Lesson 1 Slides">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Lesson 2 -->
+      <article class="card">
+        <div class="card-top">
+          <div class="badges">
+            <span class="stage-badge">Lesson 2</span>
+            <span class="ref-tag">Duff, Chapter 2 · Basic Sentences</span>
+          </div>
+          <span class="status-pill">Ready</span>
+        </div>
+        <h3>Regular Present Active Verbs (<span class="greek">-ω</span>)</h3>
+        <p class="card-desc">
+          Present active indicative endings (<span class="greek">-ω, -εις, -ει, -ομεν, -ετε, -ουσι(ν)</span>),
+          negation (<span class="greek">οὐ / οὐκ / οὐχ</span>), our first 14-word lesson vocabulary table,
+          living-Greek classroom dialogue, and Good Shepherd read-aloud.
+        </p>
+        <div class="scripture-box">
+          <span class="scripture-label">Scripture Read-Aloud · John 10:14–15 (SBLGNT)</span>
+          <span class="scripture-greek">Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός, καὶ γινώσκω τὰ ἐμά…</span>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_02/Lesson_02_Student_Notes_Phone.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Student Notes (Phone)</span>
+                <span class="resource-sub">9 pages · 185 KB · Color</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_02/Lesson_02_Student_Notes_Phone.pdf" download title="Download Lesson 2 Phone Notes" aria-label="Download Lesson 2 Phone Notes">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_02/Lesson_02_Student_Notes_Print.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Student Notes (A4 Print)</span>
+                <span class="resource-sub">3 pages · 189 KB · Grayscale</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_02/Lesson_02_Student_Notes_Print.pdf" download title="Download Lesson 2 Print Notes" aria-label="Download Lesson 2 Print Notes">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+
+          <div class="resource-item">
+            <a class="resource-open" href="Lesson_02/Lesson_02_Slides.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Live Lesson Slides</span>
+                <span class="resource-sub">14 slides · 254 KB · 16:9</span>
+              </span>
+            </a>
+            <a class="resource-dl" href="Lesson_02/Lesson_02_Slides.pdf" download title="Download Lesson 2 Slides" aria-label="Download Lesson 2 Slides">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Upcoming Roadmap -->
+    <div class="section-head">
+      <h2>Upcoming Lessons</h2>
+      <p>New materials will appear here as the course progresses.</p>
+    </div>
+
+    <section class="roadmap-list" aria-label="Planned lessons">
+      <div class="roadmap-card">
+        <div class="badges">
+          <span class="stage-badge">Lesson 3</span>
+          <span class="status-pill planned">Planned</span>
+        </div>
+        <h3>Present Active <span class="greek">-έω</span> Contract Verbs</h3>
+        <p>Duff Ch. 2–3 bridge · Common contract verbs (<span class="greek">ποιέω</span>, <span class="greek">φιλέω</span>, <span class="greek">λαλέω</span>) and contraction patterns.</p>
+      </div>
+      <div class="roadmap-card">
+        <div class="badges">
+          <span class="stage-badge">Lessons 4+</span>
+          <span class="status-pill planned">Planned</span>
+        </div>
+        <h3>Cases, Prepositions, Tenses &amp; Beyond</h3>
+        <p>Duff Ch. 3–20 · Cases &amp; gender, prepositions, adjectives, tenses, moods, pronouns, participles, voices, and New Testament readings.</p>
+      </div>
+    </section>
+
+    <!-- Pronunciation Cue Key -->
+    <details class="pron-card">
+      <summary>
+        <span>Standard Modern Greek Pronunciation Cue Key</span>
+        <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="pron-body">
+        <div class="pron-grid">
+          <div class="pron-box">
+            <strong>Word Stress</strong>
+            <p><strong>BOLD CAPS</strong> marks the stressed syllable: <span class="greek">ἀγάπη</span> → a-<strong>GHA</strong>-pee. All Greek accents (acute, grave, circumflex) are read as stress.</p>
+          </div>
+          <div class="pron-box">
+            <strong>5 Vowel Sounds</strong>
+            <p><code>a</code> (<em>father</em>) · <code>e</code> (<em>pet</em>) · <code>ee</code> (<em>see</em>) · <code>o</code> (<em>more</em>) · <code>oo</code> (<em>food</em>).</p>
+          </div>
+          <div class="pron-box">
+            <strong>Distinctive Consonants</strong>
+            <p>
+              <code>dh</code> (<em>this</em>, <span class="greek">δ</span>) ·
+              <code>th</code> (<em>think</em>, <span class="greek">θ</span>) ·
+              <code>gh</code> (soft <em>g</em>, <span class="greek">γ</span> before <em>a/o/oo</em>) ·
+              <code>y</code> (<em>yes</em>, <span class="greek">γ</span> before <em>e/ee</em>) ·
+              <code>kh</code> (<em>Bach</em>, <span class="greek">χ</span>) ·
+              <code>v</code> (<span class="greek">β</span>) ·
+              <code>z</code> (<span class="greek">ζ</span>, <span class="greek">σ</span> + voiced) ·
+              <code>ng</code> (<span class="greek">γγ, γκ</span>) ·
+              <code>nd</code> (<span class="greek">ντ</span>) ·
+              <code>mb</code> (<span class="greek">μπ</span>).
+            </p>
+          </div>
+          <div class="pron-box">
+            <strong>Silent Marks</strong>
+            <p>Smooth (<span class="greek">ἀ</span>) and rough (<span class="greek">ἁ</span>) breathings and iota subscripts (<span class="greek">ᾳ, ῃ, ῳ</span>) are kept in polytonic spelling but never pronounced.</p>
+          </div>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <footer>
+    <span>Scripture quotations follow the SBL Greek New Testament (SBLGNT). Typeset with Gentium Plus.</span>
+    <span>
+      <a href="https://github.com/jrosprs7/nt-greek-lessons" target="_blank" rel="noopener">GitHub Repository</a>
+      ·
+      <a href="https://jrosprs7.github.io/koine-classroom-greek/" target="_blank" rel="noopener">Classroom Greek Audio</a>
+    </span>
+  </footer>
+</body>
+</html>

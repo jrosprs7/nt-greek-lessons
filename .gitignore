@@ -1,0 +1,16 @@
+# Keep facilitator plans, answer keys, and internal briefs local-only
+*_Facilitator_Plan.md
+**/*Facilitator_Plan*
+COURSE_INSTRUCTIONS.md
+
+# Classroom Greek Handout is published separately at:
+# https://github.com/jrosprs7/koine-classroom-greek
+Classroom_Greek_Handout/
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
