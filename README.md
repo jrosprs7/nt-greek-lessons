@@ -22,7 +22,7 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 
 | Stage | Duff 3rd Ed. Reference | Core Focus | Status |
 |---|---|---|---|
-| **Pre-Study** | Prep for Ch. 1 | Whole alphabet, Standard Modern Greek sounds, vowel/consonant clusters, stress & silent breathings, 50 common NT words | Ready |
+| **Pre-Study** | Prep for Ch. 1 | Whole alphabet, Standard Modern Greek sounds, vowel/consonant clusters, stress & silent breathings, starter vocab for Lessons 1–3, 10 online-class phrases, and 6 interlinear NT read-aloud texts (SBLGNT) | Ready |
 | **Lesson 1** | Ch. 1 (*The alphabet*) | Live alphabet verification, false friends, sound clusters, *Polis* greetings & classroom cues, **John 1:1–5 (SBLGNT)** read-aloud | Ready |
 | **Lesson 2** | Ch. 2 (*Basic sentences*) | Regular present active indicative verbs (`-ω` verbs), first lesson vocabulary table, **John 10:14–15 (SBLGNT)** read-aloud | Ready |
 | **Lesson 3** | Ch. 2–3 bridge (`-έω` verbs) | Present active indicative of `-έω` contract verbs (`φιλέω`, `ποιέω`, `λαλέω`), 14-word vocabulary table, **John 14:10 (SBLGNT)** read-aloud | Ready |
