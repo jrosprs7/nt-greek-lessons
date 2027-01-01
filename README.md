@@ -31,8 +31,8 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 ## Folder Structure
 
 - `index.html` — GitHub Pages student portal linking all published course PDFs and the Classroom Greek Audio Handout.
-- `Vocabulary/Comprehensive_Vocabulary_Print.pdf` — Grayscale A4 complete course vocabulary handbook (16 pages, 381 core NT words across Lessons 1–21 + alphabetical Α–Ω index, embedded Gentium Plus).
-- `Vocabulary/Comprehensive_Vocabulary_Phone.pdf` — Colored narrow mobile vocabulary handbook (36 pages, 1 lesson per page + Α–Ω index, embedded Gentium Plus).
+- `Vocabulary/Comprehensive_Vocabulary_Print.pdf` — Grayscale A4 complete course vocabulary handbook (28 pages: contents + 30 online classroom phrases before Lesson 1 + 1 lesson per page for Lessons 1–21 + alphabetical Α–Ω index, embedded Gentium Plus).
+- `Vocabulary/Comprehensive_Vocabulary_Phone.pdf` — Colored narrow mobile vocabulary handbook (38 pages: directory + 30 classroom phrases + 1 lesson per page for Lessons 1–21 + Α–Ω index, embedded Gentium Plus).
 - `Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf` — Grayscale A4 pre-study guide (PDF, embedded Gentium Plus) with Modern Greek letter-name cues (**AL**-fa, **VEE**-ta, etc.).
 - `Lesson_01/Lesson_01_Slides.pdf` — Colored **16:9 widescreen** slide deck (PDF, embedded Gentium Plus) for live Zoom screen-sharing.
 - `Lesson_01/Lesson_01_Student_Notes_Print.pdf` — Grayscale A4 portrait student notes (PDF, embedded Gentium Plus) for printing/photocopying.
