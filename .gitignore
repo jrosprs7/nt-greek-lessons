@@ -3,6 +3,10 @@
 **/*Facilitator_Plan*
 COURSE_INSTRUCTIONS.md
 
+# Keep unreleased lessons local-only until unlocked on the portal
+Lesson_02/
+Lesson_03/
+
 # Classroom Greek Handout is published separately at:
 # https://github.com/jrosprs7/koine-classroom-greek
 Classroom_Greek_Handout/
