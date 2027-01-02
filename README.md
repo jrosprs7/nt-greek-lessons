@@ -22,7 +22,7 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 
 | Stage | Duff 3rd Ed. Reference | Core Focus | Status |
 |---|---|---|---|
-| **Pre-Study** | Prep for Ch. 1 | Whole alphabet, Standard Modern Greek sounds, vowel/consonant clusters, stress & silent breathings, starter vocab for Lessons 1–3, 10 online-class phrases, and 6 interlinear NT read-aloud texts (SBLGNT) | Ready |
+| **Pre-Study** | Prep for Ch. 1 | *Beginner’s Guide* (2 pp.: capital & small alphabet, Modern Greek sounds, clusters, stress & silent marks) + *Pre-Study Practice & Reading* (3 pp.: starter vocab, 10 online-class phrases, 4 interlinear NT read-aloud texts, write-and-copy assignment) | Ready |
 | **Lesson 1** | Ch. 1 (*The alphabet*) | Live alphabet verification, false friends, sound clusters, *Polis* greetings & classroom cues, **John 1:1–5 (SBLGNT)** read-aloud | Ready |
 | **Lesson 2** | Ch. 2 (*Basic sentences*) | Regular present active indicative verbs (`-ω` verbs), first lesson vocabulary table, **John 10:14–15 (SBLGNT)** read-aloud | Ready |
 | **Lesson 3** | Ch. 2–3 bridge (`-έω` verbs) | Present active indicative of `-έω` contract verbs (`φιλέω`, `ποιέω`, `λαλέω`), 14-word vocabulary table, **John 14:10 (SBLGNT)** read-aloud | Ready |
@@ -33,7 +33,8 @@ A ground-up, live online course for absolute beginners learning to read, pronoun
 - `index.html` — GitHub Pages student portal linking all published course PDFs and the Classroom Greek Audio Handout.
 - `Vocabulary/Comprehensive_Vocabulary_Print.pdf` — Grayscale A4 complete course vocabulary handbook (28 pages: contents + 30 online classroom phrases before Lesson 1 + 1 lesson per page for Lessons 1–21 + alphabetical Α–Ω index, embedded Gentium Plus).
 - `Vocabulary/Comprehensive_Vocabulary_Phone.pdf` — Colored narrow mobile vocabulary handbook (38 pages: directory + 30 classroom phrases + 1 lesson per page for Lessons 1–21 + Α–Ω index, embedded Gentium Plus).
-- `Pre-Study/Pre_Study_Manual_Alphabet_and_Reading.pdf` — Grayscale A4 pre-study guide (PDF, embedded Gentium Plus) with Modern Greek letter-name cues (**AL**-fa, **VEE**-ta, etc.).
+- `Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading.pdf` — 2-page grayscale A4 course preview (*Beginner’s Guide*: capital & small alphabet, Modern Greek letter names & sounds, vowel/consonant pairs, stress & silent marks).
+- `Pre-Study/Pre_Study_Practice_and_Reading.pdf` — 3-page grayscale A4 pre-study workbook (28 starter words for Lessons 1–3, 10 online-class phrases, 4 interlinear SBLGNT read-aloud passages on 1 page, and a pre-class write-and-copy assignment).
 - `Lesson_01/Lesson_01_Slides.pdf` — Colored **16:9 widescreen** slide deck (PDF, embedded Gentium Plus) for live Zoom screen-sharing.
 - `Lesson_01/Lesson_01_Student_Notes_Print.pdf` — Grayscale A4 portrait student notes (PDF, embedded Gentium Plus) for printing/photocopying.
 - `Lesson_01/Lesson_01_Student_Notes_Phone.pdf` — Colored narrow, single-column phone-friendly student notes (PDF, embedded Gentium Plus).
