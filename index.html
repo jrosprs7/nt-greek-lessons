@@ -210,8 +210,8 @@
       color: var(--muted);
       margin-top: 2px;
     }
-    .resource-dl {
-      flex: 0 0 40px;
+    .resource-action {
+      flex: 0 0 42px;
       display: grid;
       place-items: center;
       border-left: 1px solid var(--border);
@@ -220,7 +220,11 @@
       background: #fff;
       transition: background 0.15s ease, color 0.15s ease;
     }
-    .resource-dl:hover {
+    .resource-action.mobile {
+      color: var(--accent);
+      background: #f2f7fb;
+    }
+    .resource-action:hover {
       background: var(--accent);
       color: #fff;
     }
@@ -387,46 +391,19 @@
       <h2>Beginner’s Guide &amp; Pre-Study Practice</h2>
       <div class="resource-grid">
         <div class="resource-item">
-          <a class="resource-open" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading_Phone.pdf">
-            <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-            </span>
-            <span class="resource-meta">
-              <span class="resource-title">Beginner’s Guide (Phone)</span>
-              <span class="resource-sub">Color · 5 pp.</span>
-            </span>
-          </a>
-          <a class="resource-dl" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading_Phone.pdf" download title="Download Beginner’s Guide Phone PDF" aria-label="Download Beginner’s Guide Phone PDF">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          </a>
-        </div>
-
-        <div class="resource-item">
           <a class="resource-open" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading.pdf">
             <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             </span>
             <span class="resource-meta">
-              <span class="resource-title">Beginner’s Guide (A4 Print)</span>
-              <span class="resource-sub">Grayscale · 2 pp.</span>
+              <span class="resource-title">Beginner’s Guide</span>
+              <span class="resource-sub">A4 Print · 2 pp.</span>
             </span>
           </a>
-          <a class="resource-dl" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading.pdf" download title="Download Beginner’s Guide Print PDF" aria-label="Download Beginner’s Guide Print PDF">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <a class="resource-action mobile" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading_Phone.pdf" title="Mobile version (5 pp.)" aria-label="Open Beginner’s Guide mobile version">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
           </a>
-        </div>
-
-        <div class="resource-item">
-          <a class="resource-open" href="Pre-Study/Pre_Study_Practice_and_Reading_Phone.pdf">
-            <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-            </span>
-            <span class="resource-meta">
-              <span class="resource-title">Pre-Study Practice (Phone)</span>
-              <span class="resource-sub">Color · 6 pp.</span>
-            </span>
-          </a>
-          <a class="resource-dl" href="Pre-Study/Pre_Study_Practice_and_Reading_Phone.pdf" download title="Download Pre-Study Practice Phone PDF" aria-label="Download Pre-Study Practice Phone PDF">
+          <a class="resource-action" href="Pre-Study/Beginners_Guide_Greek_Alphabet_and_Reading.pdf" download title="Download A4 PDF" aria-label="Download Beginner’s Guide A4 PDF">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </a>
         </div>
@@ -434,14 +411,17 @@
         <div class="resource-item">
           <a class="resource-open" href="Pre-Study/Pre_Study_Practice_and_Reading.pdf">
             <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
             </span>
             <span class="resource-meta">
-              <span class="resource-title">Pre-Study Practice (A4 Print)</span>
-              <span class="resource-sub">Grayscale · 3 pp.</span>
+              <span class="resource-title">Pre-Study Practice &amp; Reading</span>
+              <span class="resource-sub">A4 Print · 3 pp.</span>
             </span>
           </a>
-          <a class="resource-dl" href="Pre-Study/Pre_Study_Practice_and_Reading.pdf" download title="Download Pre-Study Practice Print PDF" aria-label="Download Pre-Study Practice Print PDF">
+          <a class="resource-action mobile" href="Pre-Study/Pre_Study_Practice_and_Reading_Phone.pdf" title="Mobile version (6 pp.)" aria-label="Open Pre-Study Practice mobile version">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </a>
+          <a class="resource-action" href="Pre-Study/Pre_Study_Practice_and_Reading.pdf" download title="Download A4 PDF" aria-label="Download Pre-Study Practice A4 PDF">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </a>
         </div>
@@ -461,31 +441,19 @@
       </div>
       <div class="resource-grid">
         <div class="resource-item">
-          <a class="resource-open" href="Lesson_01/Lesson_01_Student_Notes_Phone.pdf">
-            <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-            </span>
-            <span class="resource-meta">
-              <span class="resource-title">Student Notes (Phone)</span>
-              <span class="resource-sub">Color · 9 pp.</span>
-            </span>
-          </a>
-          <a class="resource-dl" href="Lesson_01/Lesson_01_Student_Notes_Phone.pdf" download title="Download Lesson 1 Phone Notes" aria-label="Download Lesson 1 Phone Notes">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          </a>
-        </div>
-
-        <div class="resource-item">
           <a class="resource-open" href="Lesson_01/Lesson_01_Student_Notes_Print.pdf">
             <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             </span>
             <span class="resource-meta">
-              <span class="resource-title">Student Notes (A4 Print)</span>
-              <span class="resource-sub">Grayscale · 3 pp.</span>
+              <span class="resource-title">Student Notes</span>
+              <span class="resource-sub">A4 Print · 3 pp.</span>
             </span>
           </a>
-          <a class="resource-dl" href="Lesson_01/Lesson_01_Student_Notes_Print.pdf" download title="Download Lesson 1 Print Notes" aria-label="Download Lesson 1 Print Notes">
+          <a class="resource-action mobile" href="Lesson_01/Lesson_01_Student_Notes_Phone.pdf" title="Mobile version (9 pp.)" aria-label="Open Lesson 1 Student Notes mobile version">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </a>
+          <a class="resource-action" href="Lesson_01/Lesson_01_Student_Notes_Print.pdf" download title="Download A4 PDF" aria-label="Download Lesson 1 Student Notes A4 PDF">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </a>
         </div>
@@ -497,10 +465,10 @@
             </span>
             <span class="resource-meta">
               <span class="resource-title">Lesson Slides</span>
-              <span class="resource-sub">16:9 · 15 slides</span>
+              <span class="resource-sub">16:9 · 22 slides</span>
             </span>
           </a>
-          <a class="resource-dl" href="Lesson_01/Lesson_01_Slides.pdf" download title="Download Lesson 1 Slides" aria-label="Download Lesson 1 Slides">
+          <a class="resource-action" href="Lesson_01/Lesson_01_Slides.pdf" download title="Download Slides PDF" aria-label="Download Lesson 1 Slides">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </a>
         </div>
@@ -534,31 +502,19 @@
       <h2>Comprehensive Vocabulary Handbook</h2>
       <div class="resource-grid">
         <div class="resource-item">
-          <a class="resource-open" href="Vocabulary/Comprehensive_Vocabulary_Phone.pdf">
-            <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-            </span>
-            <span class="resource-meta">
-              <span class="resource-title">Vocabulary (Phone)</span>
-              <span class="resource-sub">Color · 38 pp.</span>
-            </span>
-          </a>
-          <a class="resource-dl" href="Vocabulary/Comprehensive_Vocabulary_Phone.pdf" download title="Download Comprehensive Vocabulary Phone PDF" aria-label="Download Comprehensive Vocabulary Phone PDF">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          </a>
-        </div>
-
-        <div class="resource-item">
           <a class="resource-open" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf">
             <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             </span>
             <span class="resource-meta">
-              <span class="resource-title">Vocabulary (A4 Print)</span>
-              <span class="resource-sub">Grayscale · 28 pp.</span>
+              <span class="resource-title">Vocabulary Handbook</span>
+              <span class="resource-sub">A4 Print · 28 pp.</span>
             </span>
           </a>
-          <a class="resource-dl" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf" download title="Download Comprehensive Vocabulary A4 Print PDF" aria-label="Download Comprehensive Vocabulary A4 Print PDF">
+          <a class="resource-action mobile" href="Vocabulary/Comprehensive_Vocabulary_Phone.pdf" title="Mobile version (38 pp.)" aria-label="Open Comprehensive Vocabulary mobile version">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          </a>
+          <a class="resource-action" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf" download title="Download A4 PDF" aria-label="Download Comprehensive Vocabulary A4 PDF">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           </a>
         </div>
