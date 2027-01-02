@@ -98,6 +98,41 @@
       padding: 18px;
       box-shadow: var(--shadow);
     }
+    .card-featured {
+      background: linear-gradient(135deg, #1b365d 0%, #234c78 100%);
+      color: #ffffff;
+      border: 1px solid #162d4e;
+      border-top: 3px solid #c9923e;
+      box-shadow: 0 6px 20px rgba(27, 54, 93, 0.16);
+    }
+    .card-featured .stage-badge {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+    .card-featured .ref-tag {
+      color: rgba(255, 255, 255, 0.8);
+    }
+    .card-featured h2 {
+      color: #ffffff;
+    }
+    .card-featured .resource-item {
+      background: #ffffff;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    .card-featured .resource-item:hover {
+      border-color: #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    }
+    .summary-sub {
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-left: 6px;
+    }
+    .dropdown-body {
+      padding: 14px 18px 16px;
+      border-top: 1px solid var(--border);
+    }
     .card-top {
       display: flex;
       flex-wrap: wrap;
@@ -358,7 +393,7 @@
 
   <main>
     <!-- Pre-Study -->
-    <article class="card">
+    <article class="card card-featured">
       <div class="card-top">
         <span class="stage-badge">Pre-Study</span>
         <span class="ref-tag">Before Lesson 1</span>
@@ -422,32 +457,33 @@
       </a>
     </section>
 
-    <article class="card" id="comprehensive-vocabulary">
-      <div class="card-top">
-        <span class="stage-badge">Full Course</span>
-        <span class="ref-tag">Lessons 1–21 · 381 Words</span>
-      </div>
-      <h2>Comprehensive Vocabulary Handbook</h2>
-      <div class="resource-grid">
-        <div class="resource-item">
-          <a class="resource-open" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf">
-            <span class="resource-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            </span>
-            <span class="resource-meta">
-              <span class="resource-title">Vocabulary Handbook</span>
-              <span class="resource-sub">A4 Print · 28 pp. · v1.0</span>
-            </span>
-          </a>
-          <a class="resource-action mobile" href="Vocabulary/Comprehensive_Vocabulary_Phone.pdf" title="Mobile version (38 pp. · v1.0)" aria-label="Open Comprehensive Vocabulary mobile version">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-          </a>
-          <a class="resource-action" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf" download title="Download A4 PDF" aria-label="Download Comprehensive Vocabulary A4 PDF">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          </a>
+    <details class="pron-card" id="comprehensive-vocabulary">
+      <summary>
+        <span>Vocabulary Handbook <span class="summary-sub">381 Words · Lessons 1–21</span></span>
+        <svg class="chev" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </summary>
+      <div class="dropdown-body">
+        <div class="resource-grid">
+          <div class="resource-item">
+            <a class="resource-open" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf">
+              <span class="resource-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              </span>
+              <span class="resource-meta">
+                <span class="resource-title">Vocabulary Handbook</span>
+                <span class="resource-sub">A4 Print · 28 pp. · v1.0</span>
+              </span>
+            </a>
+            <a class="resource-action mobile" href="Vocabulary/Comprehensive_Vocabulary_Phone.pdf" title="Mobile version (38 pp. · v1.0)" aria-label="Open Vocabulary Handbook mobile version">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </a>
+            <a class="resource-action" href="Vocabulary/Comprehensive_Vocabulary_Print.pdf" download title="Download A4 PDF" aria-label="Download Vocabulary Handbook A4 PDF">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
         </div>
       </div>
-    </article>
+    </details>
 
     <!-- Pronunciation Cue Key -->
     <details class="pron-card">
